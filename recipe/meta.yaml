@@ -1,13 +1,13 @@
 {% set name = "json-rpc" %}
-{% set version = "1.15.0" %}
+{% set version = "1.15.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/json-rpc-{{ version }}.tar.gz
-  sha256: e6441d56c1dcd54241c937d0a2dcd193bdf0bdc539b5316524713f554b7f85b9
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: e0e12cd1327d9c743eacc21aeedf432ba31b25792d46a749d850c76dc99c97d4
 
 build:
   noarch: python
