@@ -1,5 +1,5 @@
 {% set name = "json-rpc" %}
-{% set version = "1.15.2" %}
+{% set version = "1.15.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: e0e12cd1327d9c743eacc21aeedf432ba31b25792d46a749d850c76dc99c97d4
+  sha256: 50888459ef937829c4cf13bdfdf734163d2e8927dd541f045b79638a56fad450
 
 build:
   noarch: python
